@@ -1,0 +1,10 @@
+=========================================================
+ GARUDA SEMESTA GEN5 — MCU & PERIPHERAL SIMULATION TEST
+=========================================================
+GPIO Pins Output Value = a5a5 (Expected lower 16 bits: 0xA5A5)
+PASS: GPIO 32-bit Bidirectional Controller verified successfully.
+
+=========================================================
+ >>> ALL GEN5 MCU PERIPHERAL TESTS PASSED — SUCCESS (PASS) <<<
+=========================================================
+/workspace/tb/garuda_mcu_tb.v:88: $finish called at 180000 (1ps)
