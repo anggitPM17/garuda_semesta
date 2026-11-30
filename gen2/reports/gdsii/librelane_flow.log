@@ -1,8 +1,8 @@
-[11:28:30] VERBOSE  Resolved PDK variant sky130A.                     cli.py:438
+[12:08:06] VERBOSE  Resolved PDK variant sky130A.                     cli.py:438
 Version 0fe599b2afb6708d281543108caf8310912f54af not found locally, attempting 
 to download…
 Downloading common.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
-Downloading sky130_fd_io.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━━━╸          75% 0:00:57
+Downloading sky130_fd_io.tar.zst… ━━━━━━                             18% 0:05:12
 
 Traceback (most recent call last):
   File "/usr/local/bin/librelane", line 8, in <module>
