@@ -9,9 +9,11 @@ smtbmc yices
 read -formal rv64i_alu.v
 read -formal garuda_bus_arbiter.v
 read -formal garuda_response_router.v
+read -formal garuda_core_properties.sv
 prep -top garuda_bus_arbiter
 
 [files]
 ../rtl/core/rv64i_alu.v
 ../rtl/multicore/garuda_bus_arbiter.v
 ../rtl/multicore/garuda_response_router.v
+garuda_core_properties.sv
