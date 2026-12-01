@@ -1,0 +1,11 @@
+=========================================================
+ GARUDA SEMESTA — HARDWARE MESI CACHE COHERENCY TEST
+=========================================================
+State after Read (Expected Exclusive = 2): 2
+State after Write (Expected Modified = 3): 3
+State after Snoop RdX (Expected Shared = 1): 1
+
+=========================================================
+ >>> ALL HARDWARE MESI CACHE COHERENCY TESTS PASSED <<<
+=========================================================
+/workspace/tb/garuda_mesi_tb.v:71: $finish called at 140000 (1ps)
