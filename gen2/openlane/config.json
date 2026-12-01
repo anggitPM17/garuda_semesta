@@ -1,5 +1,5 @@
 {
-  "DESIGN_NAME": "garuda_4core_top",
+  "DESIGN_NAME": "garuda_gen3_heterogeneous_soc",
   "VERILOG_FILES": [
     "dir::../rtl/core/rv64i_alu.v",
     "dir::../rtl/core/rv64i_decode.v",
@@ -22,7 +22,21 @@
     "dir::../rtl/memory/garuda_shared_ram.v",
     "dir::../rtl/interrupt/garuda_clint.v",
     "dir::../rtl/interrupt/garuda_mailbox.v",
-    "dir::../rtl/multicore/garuda_4core_top.v"
+    "dir::../rtl/multicore/garuda_4core_top.v",
+    "dir::../rtl/gpu/garuda_vector_register_file.v",
+    "dir::../rtl/gpu/garuda_vector_alu.v",
+    "dir::../rtl/gpu/garuda_vpu_top.v",
+    "dir::../rtl/security/garuda_crypto_engine.v",
+    "dir::../rtl/display/garuda_framebuffer_controller.v",
+    "dir::../rtl/npu/garuda_systolic_array_8x8.v",
+    "dir::../rtl/npu/garuda_npu_afu.v",
+    "dir::../rtl/npu/garuda_npu_pooling.v",
+    "dir::../rtl/npu/garuda_npu_quantizer.v",
+    "dir::../rtl/npu/garuda_npu_top.v",
+    "dir::../rtl/peripherals/garuda_gpio.v",
+    "dir::../rtl/peripherals/garuda_uart.v",
+    "dir::../rtl/peripherals/garuda_timer_pwm.v",
+    "dir::../rtl/soc/garuda_gen3_heterogeneous_soc.v"
   ],
   "CLOCK_PORT": "clk",
   "CLOCK_PERIOD": 20.0,

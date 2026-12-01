@@ -1,0 +1,1 @@
+yosys -y /usr/local/lib/python3.11/site-packages/librelane/scripts/pyosys/synthesize.py -- --config-in /workspace/openlane/runs/RUN_2026-12-01_15-10-22/05-yosys-synthesis/config.json --extra-in /workspace/openlane/runs/RUN_2026-12-01_15-10-22/05-yosys-synthesis/extra.json --output /workspace/openlane/runs/RUN_2026-12-01_15-10-22/05-yosys-synthesis/garuda_4core_top.nl.v

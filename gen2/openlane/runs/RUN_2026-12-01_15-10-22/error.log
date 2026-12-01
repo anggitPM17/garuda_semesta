@@ -1,0 +1,5 @@
+Subprocess had a non-zero exit.
+Last 1 line(s):
+Run 'yosys -h' for help.
+
+Full log file: 'openlane/runs/RUN_2026-12-01_15-10-22/05-yosys-synthesis/yosys-synthesis.log'
