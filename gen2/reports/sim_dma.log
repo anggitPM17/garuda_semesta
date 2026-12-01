@@ -1,0 +1,12 @@
+=========================================================
+ GARUDA SEMESTA — ON-CHIP DMA CONTROLLER SIMULATION TEST
+=========================================================
+DMA Transfer Completed!
+Destination Mem[20] = deadbeefcafef00d (Expected: DEADBEEF_CAFEF00D)
+Destination Mem[21] = 123456789abcdef0 (Expected: 12345678_9ABCDEF0)
+PASS: On-Chip DMA Controller memory transfer verified successfully.
+
+=========================================================
+ >>> ALL ON-CHIP DMA TESTS PASSED — SUCCESS (PASS) <<<
+=========================================================
+/workspace/tb/garuda_dma_tb.v:104: $finish called at 195000 (1ps)
