@@ -20,6 +20,20 @@ read_verilog -sv /workspace/rtl/memory/garuda_shared_ram.v
 read_verilog -sv /workspace/rtl/interrupt/garuda_clint.v
 read_verilog -sv /workspace/rtl/interrupt/garuda_mailbox.v
 read_verilog -sv /workspace/rtl/multicore/garuda_4core_top.v
-synth -top garuda_4core_top
-write_verilog /workspace/reports/openlane/garuda_4core_top_synth.v
+read_verilog -sv /workspace/rtl/gpu/garuda_vector_register_file.v
+read_verilog -sv /workspace/rtl/gpu/garuda_vector_alu.v
+read_verilog -sv /workspace/rtl/gpu/garuda_vpu_top.v
+read_verilog -sv /workspace/rtl/security/garuda_crypto_engine.v
+read_verilog -sv /workspace/rtl/display/garuda_framebuffer_controller.v
+read_verilog -sv /workspace/rtl/npu/garuda_systolic_array_8x8.v
+read_verilog -sv /workspace/rtl/npu/garuda_npu_afu.v
+read_verilog -sv /workspace/rtl/npu/garuda_npu_pooling.v
+read_verilog -sv /workspace/rtl/npu/garuda_npu_quantizer.v
+read_verilog -sv /workspace/rtl/npu/garuda_npu_top.v
+read_verilog -sv /workspace/rtl/peripherals/garuda_gpio.v
+read_verilog -sv /workspace/rtl/peripherals/garuda_uart.v
+read_verilog -sv /workspace/rtl/peripherals/garuda_timer_pwm.v
+read_verilog -sv /workspace/rtl/soc/garuda_gen3_heterogeneous_soc.v
+synth -top garuda_gen3_heterogeneous_soc
+write_verilog /workspace/reports/openlane/garuda_gen3_soc_synth.v
 stat

@@ -95,8 +95,10 @@ module garuda_shared_ram #(
         end
     end
 
+`ifndef SYNTHESIS
     task load_hex(input string filename);
         $readmemh(filename, dmem);
     endtask
+`endif
 
 endmodule

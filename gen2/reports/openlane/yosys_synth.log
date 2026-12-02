@@ -117,5 +117,6 @@ Generating RTLIL representation for module `\garuda_memory_interconnect'.
 Successfully finished Verilog frontend.
 
 19. Executing Verilog-2005 frontend: /workspace/rtl/memory/garuda_shared_ram.v
-
-/workspace/rtl/memory/garuda_shared_ram.v:98: ERROR: syntax error, unexpected TOK_ID, expecting ',' or ')' or '['
+Parsing SystemVerilog input from `/workspace/rtl/memory/garuda_shared_ram.v' to AST representation.
+Generating RTLIL representation for module `\garuda_shared_ram'.
+Warning: Replacing memory \dmem with list of registers. See /workspace/rtl/memory/garuda_shared_ram.v:75
