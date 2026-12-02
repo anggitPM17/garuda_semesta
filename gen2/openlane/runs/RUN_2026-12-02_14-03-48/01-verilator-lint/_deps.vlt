@@ -1,0 +1,5 @@
+`verilator_config
+lint_off -rule DECLFILENAME
+lint_off -rule EOFNEWLINE
+lint_off -rule UNDRIVEN -file "/workspace/openlane/runs/RUN_2026-12-02_14-03-48/tmp/5d0288fc65ad40bd851814339f74caf8.bb.v"
+lint_off -rule UNUSEDSIGNAL -file "/workspace/openlane/runs/RUN_2026-12-02_14-03-48/tmp/5d0288fc65ad40bd851814339f74caf8.bb.v"

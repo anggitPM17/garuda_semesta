@@ -1,0 +1,32 @@
+name: Garuda Semesta Master CI Audit
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Checkout Repository
+      uses: actions/checkout@v3
+
+    - name: Set up Python
+      uses: actions/setup-python@v4
+      with:
+        python-version: '3.11'
+
+    - name: Install Dependencies & Icarus Verilog
+      run: |
+        sudo apt-get update
+        sudo apt-get install -y iverilog make build-essential zstd
+
+    - name: Run Master Chip Audit Suite
+      env:
+        GIT_COMMIT_SHA: ${{ github.sha }}
+        GIT_BRANCH: ${{ github.ref_name }}
+      run: |
+        cd gen2
+        python -u run_master_audit.py
