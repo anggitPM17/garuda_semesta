@@ -7,7 +7,7 @@ def main():
     repo_dir = os.path.dirname(os.path.abspath(__file__))
 
     print("=========================================================", flush=True)
-    print(" GARUDA SEMESTA — MASTER CHIP FAMILY AUDIT SUITE (GEN2-GEN5 + DMA + MESI)", flush=True)
+    print(" GARUDA SEMESTA — MASTER CHIP FAMILY AUDIT SUITE (V16.0 ULTRA-SOC)", flush=True)
     print("=========================================================", flush=True)
 
     scripts = [
@@ -20,7 +20,8 @@ def main():
         ("tests/run_npu_tests.py", "Gen4 Super-NPU AI Engine & Pooling/Quantizer"),
         ("tests/run_mcu_tests.py", "Gen5 MCU GPIO, UART & PWM Peripherals"),
         ("tests/run_dma_tests.py", "On-Chip DMA Controller High-Speed Memory Transfer"),
-        ("tests/run_mesi_tests.py", "Hardware MESI Cache Coherency State Machine")
+        ("tests/run_mesi_tests.py", "Hardware MESI Cache Coherency State Machine"),
+        ("tests/run_ultra_soc_tests.py", "Sovereign Ultra-SoC V16.0 Apple-Class Architecture")
     ]
 
     env = os.environ.copy()
@@ -40,7 +41,7 @@ def main():
             print(f"[MASTER AUDIT] PASSED: {desc}", flush=True)
 
     print("\n=========================================================", flush=True)
-    print(" >>> MASTER AUDIT COMPLETE: ALL CHIP FAMILIES, DMA & MESI 100% PASSED <<<", flush=True)
+    print(" >>> MASTER AUDIT COMPLETE: ALL CHIP FAMILIES & ULTRA-SOC V16.0 100% PASSED <<<", flush=True)
     print("=========================================================", flush=True)
 
 if __name__ == "__main__":

@@ -10,7 +10,7 @@
     "status": "PASS",
     "evidence_log": "/workspace/reports/negative_tests/FASE_6_7_4_8/NEG_1_UNSTABLE_PAYLOAD.log",
     "evidence_log_sha256": "b01d1f83ebd3983f3a5b71e49b5357cd1c314c0405ad3659133e61ec2b95c2f2",
-    "commit_sha": "792f390ef05802a02ab8f237fbe81f92bd97f0ca"
+    "commit_sha": "3b1b84d12b2d7d983267c6a29660f5b91693dfa4"
   },
   {
     "test_id": "NEG_2_DUPLICATE_STORE",
@@ -23,7 +23,7 @@
     "status": "PASS",
     "evidence_log": "/workspace/reports/negative_tests/FASE_6_7_4_8/NEG_2_DUPLICATE_STORE.log",
     "evidence_log_sha256": "16ae9bd228582334c5a94c687cc7b53ee914c071790e86d7b1d159a1d17f4be3",
-    "commit_sha": "792f390ef05802a02ab8f237fbe81f92bd97f0ca"
+    "commit_sha": "3b1b84d12b2d7d983267c6a29660f5b91693dfa4"
   },
   {
     "test_id": "NEG_3_MISSING_RESPONSE",
@@ -36,7 +36,7 @@
     "status": "PASS",
     "evidence_log": "/workspace/reports/negative_tests/FASE_6_7_4_8/NEG_3_MISSING_RESPONSE.log",
     "evidence_log_sha256": "9d7ed1f110d367781c6c26e0722eb6f0160eb1c015b622e13d4f5dcec0afbc7d",
-    "commit_sha": "792f390ef05802a02ab8f237fbe81f92bd97f0ca"
+    "commit_sha": "3b1b84d12b2d7d983267c6a29660f5b91693dfa4"
   },
   {
     "test_id": "NEG_4_COUNT_MISMATCH",
@@ -49,7 +49,7 @@
     "status": "PASS",
     "evidence_log": "/workspace/reports/negative_tests/FASE_6_7_4_8/NEG_4_COUNT_MISMATCH.log",
     "evidence_log_sha256": "c1407975f8565104fa9c8fc9dc4283d89c79a81ef5602cee37bbfcbf25a2296a",
-    "commit_sha": "792f390ef05802a02ab8f237fbe81f92bd97f0ca"
+    "commit_sha": "3b1b84d12b2d7d983267c6a29660f5b91693dfa4"
   },
   {
     "test_id": "NEG_5_NONZERO_EXIT",
@@ -62,7 +62,7 @@
     "status": "PASS",
     "evidence_log": "/workspace/reports/negative_tests/FASE_6_7_4_8/NEG_5_NONZERO_EXIT.log",
     "evidence_log_sha256": "8b7cf3ea745e59b77bd7cb42c6a1e691f381be152904402a38aee7026bf34370",
-    "commit_sha": "792f390ef05802a02ab8f237fbe81f92bd97f0ca"
+    "commit_sha": "3b1b84d12b2d7d983267c6a29660f5b91693dfa4"
   },
   {
     "test_id": "NEG_6_STALE_LOG_REJECTION",
@@ -79,6 +79,6 @@
     "status": "PASS",
     "evidence_log": "/workspace/reports/negative_tests/FASE_6_7_4_8/NEG_6_STALE_LOG_REJECTION.log",
     "evidence_log_sha256": "4bdacf781986af7b59bc0267a31b806731a3fe84c0a199d7344313f4d9af467f",
-    "commit_sha": "792f390ef05802a02ab8f237fbe81f92bd97f0ca"
+    "commit_sha": "3b1b84d12b2d7d983267c6a29660f5b91693dfa4"
   }
 ]

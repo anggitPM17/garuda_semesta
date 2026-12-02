@@ -1,0 +1,12 @@
+=========================================================
+ GARUDA SOVEREIGN ULTRA-SOC (APPLE SILICON CLASS) TEST
+=========================================================
+NPU 256-MAC Inference Done = 1
+CPU Cluster Halted Status  = 0000
+Display Sync Signals       = HSYNC:1 VSYNC:1
+PASS: Garuda Sovereign Ultra-SoC V16.0 verified successfully.
+
+=========================================================
+ >>> ALL SOVEREIGN ULTRA-SOC TESTS PASSED — SUCCESS <<<
+=========================================================
+/workspace/tb/garuda_sovereign_ultra_soc_tb.v:60: $finish called at 75000 (1ps)
