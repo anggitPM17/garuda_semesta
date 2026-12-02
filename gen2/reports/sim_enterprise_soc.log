@@ -1,0 +1,12 @@
+=========================================================
+ GARUDA SEMESTA — MILLION-GATE ENTERPRISE SOC TEST
+=========================================================
+Enterprise 32x32 NPU (1,024 MACs) Done = 1
+CPU Cluster Status                     = 0000
+Display Sync                           = HSYNC:1 VSYNC:1
+PASS: Million-Gate Enterprise Super-SoC verified successfully.
+
+=========================================================
+ >>> ALL MILLION-GATE ENTERPRISE SOC TESTS PASSED <<<
+=========================================================
+/workspace/tb/garuda_million_gate_enterprise_soc_tb.v:59: $finish called at 75000 (1ps)
