@@ -42,7 +42,8 @@
   "CLOCK_PERIOD": 20.0,
   "FP_CORE_UTIL": 40,
   "SYNTH_STRATEGY": "AREA 0",
-  "PL_TARGET_DENSITY": 0.55,
-  "FP_PDN_CORE_RING": false,
+  "PL_TARGET_DENSITY_PCT": 55,
+  "FP_PDN_CORE_RING": true,
+  "FP_FLOORPLAN_TCL": "dir::floorplan.tcl",
   "RUN_SYNTHESIS_ABCMAS": true
 }
