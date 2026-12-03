@@ -1,0 +1,10 @@
+=========================================================
+ GARUDA SEMESTA — ENTERPRISE ADVANCED FEATURES TEST
+=========================================================
+NoC Routed Flit Out = 00000000000000cafebabe98765432 (Expected Payload: CAFE_BABE_9876_5432)
+Virtualization Mode Active = 1 (Expected: 1)
+
+=========================================================
+ >>> ALL ENTERPRISE ADVANCED TESTS PASSED — SUCCESS <<<
+=========================================================
+/workspace/tb/garuda_enterprise_advanced_tb.v:96: $finish called at 100000 (1ps)
