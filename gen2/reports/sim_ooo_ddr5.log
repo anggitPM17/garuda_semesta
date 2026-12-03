@@ -1,0 +1,10 @@
+=========================================================
+ GARUDA SEMESTA — OOO EXECUTION & DDR5 PHY SIMULATION TEST
+=========================================================
+ROB In-Order Commit Verified: Reg x1 = 66 (Expected: 42)
+DDR5 Read Data = cafebabe12345678 (Expected: CAFEBABE_12345678)
+
+=========================================================
+ >>> ALL OOO & DDR5 PHY TESTS PASSED — SUCCESS (PASS) <<<
+=========================================================
+/workspace/tb/garuda_ooo_ddr5_tb.v:115: $finish called at 155000 (1ps)
