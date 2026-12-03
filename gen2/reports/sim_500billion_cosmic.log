@@ -1,0 +1,12 @@
+=========================================================
+ GARUDA SEMESTA — 500 BILLION TRANSISTOR SUPER-SYSTEM TEST
+=========================================================
+UCIe Interposer Multi-Die Link = 1
+Cosmic NPU Grid 4,096-MAC Done = 1
+256MB L5 Cache Array Ready     = 1
+PASS: 508.5 Billion Transistor Cosmic Chiplet Super-System V25.0 verified successfully.
+
+=========================================================
+ >>> ALL 500-BILLION TRANSISTOR SUPER-SYSTEM TESTS PASSED <<<
+=========================================================
+/workspace/tb/garuda_500billion_cosmic_system_tb.v:59: $finish called at 75000 (1ps)

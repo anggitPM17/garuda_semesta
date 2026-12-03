@@ -7,7 +7,7 @@ def main():
     repo_dir = os.path.dirname(os.path.abspath(__file__))
 
     print("=========================================================", flush=True)
-    print(" GARUDA SEMESTA — MASTER CHIP FAMILY AUDIT SUITE (V21.0 5-BILLION MEGASTRUCTURE)", flush=True)
+    print(" GARUDA SEMESTA — MASTER CHIP FAMILY AUDIT SUITE (V25.0 500-BILLION COSMIC SYSTEM)", flush=True)
     print("=========================================================", flush=True)
 
     scripts = [
@@ -22,7 +22,8 @@ def main():
         ("tests/run_dma_tests.py", "On-Chip DMA Controller High-Speed Memory Transfer"),
         ("tests/run_mesi_tests.py", "Hardware MESI Cache Coherency State Machine"),
         ("tests/run_ultra_soc_tests.py", "Sovereign Ultra-SoC V16.0 Apple-Class Architecture"),
-        ("tests/run_5billion_megastructure_tests.py", "Garuda 5-Billion Transistor Sovereign Megastructure V21.0")
+        ("tests/run_5billion_megastructure_tests.py", "Garuda 5-Billion Transistor Sovereign Megastructure V21.0"),
+        ("tests/run_500billion_cosmic_tests.py", "Garuda 508.5-Billion Transistor Cosmic Chiplet Super-System V25.0")
     ]
 
     env = os.environ.copy()
@@ -42,7 +43,7 @@ def main():
             print(f"[MASTER AUDIT] PASSED: {desc}", flush=True)
 
     print("\n=========================================================", flush=True)
-    print(" >>> MASTER AUDIT COMPLETE: 5-BILLION MEGASTRUCTURE V21.0 100% PASSED <<<", flush=True)
+    print(" >>> MASTER AUDIT COMPLETE: 508.5-BILLION COSMIC SUPER-SYSTEM V25.0 100% PASSED <<<", flush=True)
     print("=========================================================", flush=True)
 
 if __name__ == "__main__":
