@@ -7,4 +7,4 @@ Virtualization Mode Active = 1 (Expected: 1)
 =========================================================
  >>> ALL ENTERPRISE ADVANCED TESTS PASSED — SUCCESS <<<
 =========================================================
-/workspace/tb/garuda_enterprise_advanced_tb.v:96: $finish called at 100000 (1ps)
+/workspace/tb/garuda_enterprise_advanced_tb2.v:94: $finish called at 100000 (1ps)

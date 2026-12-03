@@ -1,0 +1,11 @@
+=========================================================
+ GARUDA SEMESTA — NVIDIA-CLASS TENSOR-SOC 500M+ TEST
+=========================================================
+NVIDIA TensorCore MMA Done = 1
+16MB L3 Cache Ready       = 1
+PASS: NVIDIA-Class Tensor-SoC (500M+ Transistors) verified successfully.
+
+=========================================================
+ >>> ALL NVIDIA-CLASS TENSOR-SOC TESTS PASSED <<<
+=========================================================
+/workspace/tb/garuda_nvidia_tensor_soc_tb2.v:61: $finish called at 75000 (1ps)
