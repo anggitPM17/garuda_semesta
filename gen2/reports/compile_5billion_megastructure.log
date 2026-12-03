@@ -1,0 +1,7 @@
+
+/workspace/rtl/soc/garuda_5billion_megastructure_soc.v:55: warning: Instantiating module garuda_vpu_top with dangling input port 3 (v_valid) floating.
+/workspace/rtl/soc/garuda_5billion_megastructure_soc.v:55: warning: Instantiating module garuda_vpu_top with dangling input port 4 (vop) floating.
+/workspace/rtl/soc/garuda_5billion_megastructure_soc.v:55: warning: Instantiating module garuda_vpu_top with dangling input port 5 (vmask) floating.
+/workspace/rtl/soc/garuda_5billion_megastructure_soc.v:55: warning: Instantiating module garuda_vpu_top with dangling input port 6 (vs1_addr) floating.
+/workspace/rtl/soc/garuda_5billion_megastructure_soc.v:55: warning: Instantiating module garuda_vpu_top with dangling input port 7 (vs2_addr) floating.
+/workspace/rtl/soc/garuda_5billion_megastructure_soc.v:55: warning: Instantiating module garuda_vpu_top with dangling input port 8 (vd_addr) floating.
