@@ -1,0 +1,14 @@
+=========================================================
+ GARUDA SEMESTA — SUPREME ENTERPRISE MASTER SOC TEST
+=========================================================
+Master CPU Status            = 0000
+Master Tensor Core Done      = 1
+Master NoC Router Active     = 1
+Master Hypervisor Active     = 1
+Master System Ready          = 1
+PASS: Supreme Enterprise Master SoC verified successfully.
+
+=========================================================
+ >>> ALL SUPREME ENTERPRISE MASTER SOC TESTS PASSED <<<
+=========================================================
+/workspace/tb/garuda_supreme_enterprise_master_soc_tb.v:65: $finish called at 75000 (1ps)
