@@ -1,0 +1,14 @@
+=========================================================
+ GARUDA SEMESTA — UNIFIED MULTI-GENERATIONAL SOC TEST
+=========================================================
+Gen2 CPU Cluster Status = 0000
+Gen3 GPU VPU Done       = 1
+Gen4 Super-NPU Done     = 1
+Gen5 MCU Ready          = 1
+Cosmic Active           = 1
+PASS: Unified Multi-Generational Enterprise SoC verified successfully.
+
+=========================================================
+ >>> ALL UNIFIED MULTI-GEN SOC TESTS PASSED — SUCCESS <<<
+=========================================================
+/workspace/tb/garuda_unified_multigen_soc_tb.v:65: $finish called at 75000 (1ps)
