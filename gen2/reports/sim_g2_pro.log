@@ -1,0 +1,12 @@
+=========================================================
+ GARUDA SEMESTA — G2-PRO ENTERPRISE SOC TEST
+=========================================================
+G2-Pro CPU Status = 1111
+G2-Pro Ready      = 1
+Display Sync      = HSYNC:1 VSYNC:1
+PASS: G2-Pro Enterprise Heterogeneous Super-SoC verified successfully.
+
+=========================================================
+ >>> ALL G2-PRO SOC TESTS PASSED — SUCCESS <<<
+=========================================================
+/workspace/tb/garuda_g2_pro_soc_tb.v:45: $finish called at 120000 (1ps)
