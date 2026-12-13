@@ -1,0 +1,11 @@
+=========================================================
+ GARUDA SEMESTA — SUPREME ADVANCED FEATURES TEST (CDC, ECC, MPU)
+=========================================================
+CDC Async FIFO Read Data = deadbeefcafef00d (Expected: DEADBEEF_CAFEF00D)
+ECC Corrected Data = 123456789abcdef0 (Expected: 123456789ABCDEF0)
+TrustZone Secure Region Access by Non-Secure (Violation = 1, Expected = 1)
+
+=========================================================
+ >>> ALL SUPREME ADVANCED TESTS PASSED — SUCCESS (PASS) <<<
+=========================================================
+/workspace/tb/garuda_supreme_enterprise_advanced_tb.v:98: $finish called at 216000 (1ps)
