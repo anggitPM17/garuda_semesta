@@ -33,7 +33,7 @@ def main():
     commit_sha, branch_name, is_dirty = get_git_provenance(repo_dir)
 
     print("=========================================================", flush=True)
-    print(" GARUDA SEMESTA — G2-PRO ENTERPRISE SOC VERIFICATION", flush=True)
+    print(" GARUDA SEMESTA — G2-PRO ULTRA ENTERPRISE SOC VERIFICATION", flush=True)
     print("=========================================================", flush=True)
 
     vvp_out = os.path.join(reports_dir, "garuda_g2_pro_soc_tb.vvp")
@@ -67,7 +67,9 @@ def main():
         "rtl/gpu/garuda_vector_alu.v",
         "rtl/gpu/garuda_vpu_top.v",
         "rtl/display/garuda_framebuffer_controller.v",
-        "rtl/multicore/garuda_pro_crossbar_interconnect.v",
+        "rtl/multicore/garuda_pro_fair_crossbar.v",
+        "rtl/cache/garuda_mesi_controller.v",
+        "rtl/power/garuda_dvfs_power_controller.v",
         "rtl/soc/garuda_g2_pro_heterogeneous_soc.v",
         "tb/garuda_g2_pro_soc_tb.v"
     ]

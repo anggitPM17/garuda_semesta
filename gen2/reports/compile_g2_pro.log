@@ -30,3 +30,5 @@
 /workspace/rtl/soc/garuda_g2_pro_heterogeneous_soc.v:25: warning: Instantiating module garuda_vpu_top with dangling input port 6 (vs1_addr) floating.
 /workspace/rtl/soc/garuda_g2_pro_heterogeneous_soc.v:25: warning: Instantiating module garuda_vpu_top with dangling input port 7 (vs2_addr) floating.
 /workspace/rtl/soc/garuda_g2_pro_heterogeneous_soc.v:25: warning: Instantiating module garuda_vpu_top with dangling input port 8 (vd_addr) floating.
+/workspace/rtl/soc/garuda_g2_pro_heterogeneous_soc.v:35: warning: Port 5 (cache_line_addr) of garuda_mesi_controller expects 32 bits, got 64.
+/workspace/rtl/soc/garuda_g2_pro_heterogeneous_soc.v:35:        : Pruning 32 high bits of the expression.

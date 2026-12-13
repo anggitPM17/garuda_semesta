@@ -1,5 +1,5 @@
 `timescale 1ns / 1ps
-// GARUDA SEMESTA — G2-Pro Enterprise Heterogeneous Super-SoC (Multi-Channel Crossbar Architecture)
+// GARUDA SEMESTA — G2-Pro Enterprise Heterogeneous Super-SoC (Fair Crossbar, MESI & DVFS)
 module garuda_g2_pro_heterogeneous_soc (
     input  wire        clk,
     input  wire        rst_n,
@@ -27,11 +27,40 @@ module garuda_g2_pro_heterogeneous_soc (
         .rst_n(rst_n)
     );
 
-    // 3. Multi-Channel Priority Crossbar Interconnect
+    // 3. MESI Cache Coherency Controller & DVFS Power Controller
+    wire [1:0] mesi_state;
+    wire [1:0] cpu_freq_scaler;
+    wire gpu_pwr_gate, npu_pwr_gate;
+
+    garuda_mesi_controller mesi_inst (
+        .clk(clk),
+        .rst_n(rst_n),
+        .cpu_read(1'b1),
+        .cpu_write(1'b0),
+        .cache_line_addr(64'h1000),
+        .mesi_state_out(mesi_state),
+        .hit(),
+        .miss(),
+        .snoop_bus_rd(1'b0),
+        .snoop_bus_rdx(1'b0),
+        .snoop_invalidate_out()
+    );
+
+    garuda_dvfs_power_controller dvfs_inst (
+        .clk(clk),
+        .rst_n(rst_n),
+        .gpu_idle_signal(1'b0),
+        .npu_idle_signal(1'b0),
+        .cpu_frequency_scaler(cpu_freq_scaler),
+        .gpu_power_gate_n(gpu_pwr_gate),
+        .npu_power_gate_n(npu_pwr_gate)
+    );
+
+    // 4. Fair Round-Robin Crossbar Interconnect
     wire [63:0] mem_addr, mem_wdata, mem_rdata;
     wire        mem_valid, mem_wen, mem_ready, mem_resp_valid;
 
-    garuda_pro_crossbar_interconnect crossbar_inst (
+    garuda_pro_fair_crossbar fair_crossbar_inst (
         .clk(clk),
         .rst_n(rst_n),
         .cpu_addr(64'h8000_0000), .cpu_valid(1'b1), .cpu_wen(1'b0), .cpu_wdata(64'd0), .cpu_ready(), .cpu_rdata(), .cpu_resp_valid(),
@@ -40,7 +69,7 @@ module garuda_g2_pro_heterogeneous_soc (
         .mem_addr(mem_addr), .mem_valid(mem_valid), .mem_wen(mem_wen), .mem_wdata(mem_wdata), .mem_ready(mem_ready), .mem_rdata(mem_rdata), .mem_resp_valid(mem_resp_valid)
     );
 
-    // 4. Shared Main RAM Subsystem
+    // 5. Shared Main RAM Subsystem
     garuda_shared_ram #(.LATENCY(1)) shared_ram_inst (
         .clk(clk),
         .rst_n(rst_n),
@@ -54,7 +83,7 @@ module garuda_g2_pro_heterogeneous_soc (
         .resp_valid(mem_resp_valid)
     );
 
-    // 5. Framebuffer Display Controller
+    // 6. Framebuffer Display Controller
     garuda_framebuffer_controller fb_controller (
         .clk(clk),
         .rst_n(rst_n),
