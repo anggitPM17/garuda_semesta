@@ -1,0 +1,11 @@
+=========================================================
+ GARUDA SEMESTA — SUPREME COSMIC ADVANCED TEST (DTM, MBIST, TLB)
+=========================================================
+Thermal Throttle Active = 1 (Expected: 1), Divider = 1
+MBIST Done = 1, Fail = 0 (Expected: Done=1, Fail=0)
+TLB Flush ACK Vector = 1111 (Expected: 1111)
+
+=========================================================
+ >>> ALL SUPREME COSMIC ADVANCED TESTS PASSED — SUCCESS (PASS) <<<
+=========================================================
+/workspace/tb/garuda_supreme_cosmic_advanced_tb.v:96: $finish called at 20625000 (1ps)
