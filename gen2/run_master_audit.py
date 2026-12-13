@@ -7,7 +7,7 @@ def main():
     repo_dir = os.path.dirname(os.path.abspath(__file__))
 
     print("=========================================================", flush=True)
-    print(" GARUDA SEMESTA — MASTER CHIP FAMILY AUDIT SUITE (V25.0 500-BILLION COSMIC SYSTEM)", flush=True)
+    print(" GARUDA SEMESTA — MASTER CHIP FAMILY AUDIT SUITE (G2-PRO ULTRA)", flush=True)
     print("=========================================================", flush=True)
 
     scripts = [
@@ -23,7 +23,8 @@ def main():
         ("tests/run_mesi_tests.py", "Hardware MESI Cache Coherency State Machine"),
         ("tests/run_ultra_soc_tests.py", "Sovereign Ultra-SoC V16.0 Apple-Class Architecture"),
         ("tests/run_5billion_megastructure_tests.py", "Garuda 5-Billion Transistor Sovereign Megastructure V21.0"),
-        ("tests/run_500billion_cosmic_tests.py", "Garuda 508.5-Billion Transistor Cosmic Chiplet Super-System V25.0")
+        ("tests/run_500billion_cosmic_tests.py", "Garuda 508.5-Billion Transistor Cosmic Chiplet Super-System V25.0"),
+        ("tests/run_g2_pro_tests.py", "G2-Pro Enterprise Ultra Super-SoC")
     ]
 
     env = os.environ.copy()
@@ -43,7 +44,7 @@ def main():
             print(f"[MASTER AUDIT] PASSED: {desc}", flush=True)
 
     print("\n=========================================================", flush=True)
-    print(" >>> MASTER AUDIT COMPLETE: 508.5-BILLION COSMIC SUPER-SYSTEM V25.0 100% PASSED <<<", flush=True)
+    print(" >>> MASTER AUDIT COMPLETE: G2-PRO ULTRA & ALL CHIP FAMILIES 100% PASSED <<<", flush=True)
     print("=========================================================", flush=True)
 
 if __name__ == "__main__":
