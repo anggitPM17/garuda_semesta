@@ -1,0 +1,9 @@
+=========================================================
+ GARUDA SEMESTA — HBM4 256-BIT INTERPOSER MEMORY TEST
+=========================================================
+HBM4 256-bit Read Data [63:0] = cafebabe12345678 (Expected: CAFEBABE_12345678)
+
+=========================================================
+ >>> ALL HBM4 INTERPOSER TESTS PASSED — SUCCESS (PASS) <<<
+=========================================================
+/workspace/tb/garuda_hbm4_interposer_tb.v:60: $finish called at 75000 (1ps)
