@@ -1,0 +1,10 @@
+=========================================================
+ GARUDA SEMESTA — HYPER SUPREME TEST (In-Cache ALU & NVLink)
+=========================================================
+In-Cache Atomic Result = 150 (Expected: 150)
+NVLink Node 0 Read Data = cafebabe99999999 (Expected: CAFEBABE_99999999)
+
+=========================================================
+ >>> ALL HYPER SUPREME TESTS PASSED — SUCCESS (PASS) <<<
+=========================================================
+/workspace/tb/garuda_supreme_cosmic_hyper_tb.v:84: $finish called at 200000 (1ps)
