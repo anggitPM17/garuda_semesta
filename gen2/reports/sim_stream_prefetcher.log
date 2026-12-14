@@ -1,0 +1,9 @@
+=========================================================
+ GARUDA SEMESTA — STREAM PREFETCHER TEST
+=========================================================
+Prefetch Address = 0000000000001040 (Expected: 1040)
+
+=========================================================
+ >>> ALL STREAM PREFETCHER TESTS PASSED — SUCCESS <<<
+=========================================================
+/workspace/tb/garuda_stream_prefetcher_tb.v:41: $finish called at 60000 (1ps)
