@@ -1,0 +1,11 @@
+=========================================================
+ GARUDA SEMESTA — ULTIMATE COSMIC TEST (UCIe Link & Gshare)
+=========================================================
+UCIe Link Active = 1 (Expected: 1)
+UCIe RX Data = 123456789abcdef0, CRC Error = 0 (Expected: No CRC Error)
+Gshare Predicted Taken = 1
+
+=========================================================
+ >>> ALL SUPREME COSMIC ULTIMATE TESTS PASSED — SUCCESS <<<
+=========================================================
+/workspace/tb/garuda_supreme_cosmic_ultimate_tb.v:75: $finish called at 170000 (1ps)
