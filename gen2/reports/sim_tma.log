@@ -1,0 +1,9 @@
+=========================================================
+ GARUDA SEMESTA — TENSOR MEMORY ACCELERATOR (TMA) TEST
+=========================================================
+TMA Asynchronous Transfer Done = 1 (Expected: 1)
+
+=========================================================
+ >>> ALL TMA TESTS PASSED — SUCCESS (PASS) <<<
+=========================================================
+/workspace/tb/garuda_tma_tb.v:69: $finish called at 195000 (1ps)
